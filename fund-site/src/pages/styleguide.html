@@ -1,0 +1,50 @@
+<main id="main">
+  <div class="page-head wrap">
+    <p class="eyebrow"><span class="no">§</span> THE DESIGN SYSTEM · ONE PAGE</p>
+    <h1 class="mega">STYLEGUIDE</h1>
+    <p class="lede">The visual baseline for the whole site — every primitive in its states, on one page. If a surface disagrees with this page, the surface is wrong. Tokens live in <strong>assets/css/site.css</strong>; type is Oswald (ministry display), Inter (UI), IBM Plex Mono (data).</p>
+  </div>
+
+  <section class="section wrap" aria-label="Type">
+    <div class="sec-head"><span class="sec-no">01</span><h2 class="sec-title">Type</h2></div>
+    <p class="mega" style="font-size:64px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.01em">Ministry Display 44</p>
+    <p style="font-size:17px;color:var(--mist);max-width:60ch;margin-top:12px">Inter body — the quick brown fox jumps over the lazy dog. Figures in data type are tabular: <span class="num">1,234,567.89 · 0.2645 · 117,480</span></p>
+    <p class="eyebrow" style="margin-top:14px"><span class="no">02</span> EYEBROW · NUMBERED · RULED</p>
+  </section>
+
+  <section class="section wrap" aria-label="Controls and marks">
+    <div class="sec-head"><span class="sec-no">02</span><h2 class="sec-title">Controls &amp; marks</h2></div>
+    <p style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <a class="btn btn-signal" href="#">Signal action <span class="arr">→</span></a>
+      <a class="btn" href="#">Quiet action <span class="arr">→</span></a>
+      <button class="btn" type="button" disabled>Disabled</button>
+      <span class="badge badge-sim">SIM · Solari</span>
+      <span class="badge badge-real">REAL</span>
+      <span class="badge badge-lock">LOCKED</span>
+      <span class="tick gain">▲ gain</span><span class="tick loss">▼ loss</span>
+    </p>
+    <p style="color:var(--muted);font-size:13.5px;margin-top:12px;max-width:64ch">Green and red appear only on P&amp;L. Everywhere else, colour is state: sky for information, amber for SIM money and caution, signal red for the one primary action and the current station.</p>
+  </section>
+
+  <section class="section wrap" aria-label="Table and states">
+    <div class="sec-head"><span class="sec-no">03</span><h2 class="sec-title">Table &amp; the five states</h2></div>
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Data table</span><span class="badge badge-real">REAL</span><p class="panel-note">12px uppercase heads · 40–44px rows · tabular numerals</p></div>
+      <div style="overflow-x:auto">
+      <table class="data" aria-label="Styleguide table">
+        <thead><tr><th scope="col">Symbol / Name</th><th scope="col" style="text-align:right">Quantity</th><th scope="col" style="text-align:right">Last</th><th scope="col" style="text-align:right">Day change</th></tr></thead>
+        <tbody>
+          <tr><td colspan="4" style="text-align:center;padding:0">
+            <div class="empty">
+              <span class="empty-mark">NO DATA</span>
+              <p><strong>The no-data state is designed, never bare.</strong> It says why, names its source, and offers the retry — the honest stub pattern for every unconnected surface on this site.</p>
+              <div class="empty-meta">Source: named source · As of — <button class="retry" type="button" data-retry>Retry</button></div>
+            </div>
+          </td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <p style="color:var(--muted);font-size:13.5px;margin-top:14px;max-width:64ch">The other four states: loading renders a skeleton at final row heights after 100ms; first-use is positive with one primary action; no-results restates the filters with a clear path; error speaks plainly, names what still works, and carries a reference in mono. Success confirms with an ID and a timestamp.</p>
+  </section>
+</main>

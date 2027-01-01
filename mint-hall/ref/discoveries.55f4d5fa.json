@@ -1,0 +1,876 @@
+{
+ "table": "guardian_city_discoveries",
+ "version": "D17",
+ "plan_only": true,
+ "display_owner": "Ultron",
+ "source": {
+  "doc": "Jake Day 3 discovery doc",
+  "ts": "1792763093.868939",
+  "sha256_prefix": "465aa943",
+  "site_tabs_sha256_prefix": "551d359b",
+  "author": "Vision (D17): Jake's name, place, trigger, see, hear, cost, gate and note carried verbatim"
+ },
+ "budget": {
+  "draw_calls_max_exclusive": 150,
+  "texture_mb_max_exclusive": 256,
+  "p95_ms_max": 16.8,
+  "rule": "a discovery adds no permanent draw calls and no new textures; one transient call at most"
+ },
+ "day_parts": [
+  "dawn",
+  "day",
+  "dusk",
+  "night"
+ ],
+ "reward_kinds": [
+  "cosmetic",
+  "lore",
+  "vantage"
+ ],
+ "never": [
+  "money",
+  "access"
+ ],
+ "discoveries": [
+  {
+   "n": 1,
+   "id": "first-light-meridian",
+   "name": "First Light Meridian",
+   "place": "gatehouse",
+   "place_title": "Gatehouse",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "dawn"
+    ],
+    "how": "dawn; stand inside the arch as the sun clears the horizon.",
+    "gate_text": "dawn"
+   },
+   "see": "the keystone's shadow crosses a brass meridian inlay in the plaza floor, aligning exactly at sunrise.",
+   "hear": "one low bell from the shared SFX bank.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the keystone's shadow meets the brass meridian line at sunrise",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Dawn. The keystone's shadow lies along the brass line in the plaza floor.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the existing sun shadow pass renders it; the inlay reuses the Courthouse trim texture."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 1
+   }
+  },
+  {
+   "n": 2,
+   "id": "whisper-gallery",
+   "name": "The Whisper Gallery",
+   "place": "courthouse",
+   "place_title": "Courthouse",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action; hold still beneath the dome for two seconds.",
+    "gate_text": "none"
+   },
+   "see": "dust motes in the light shaft brighten as you speak.",
+   "hear": "your voice returns once, two seconds late, from the dome.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the dome returns your words once, two seconds late",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Beneath the dome. Your words come back from above, two seconds late.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the reverb uses the existing audio send."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 2
+   }
+  },
+  {
+   "n": 3,
+   "id": "lantern-tide",
+   "name": "Lantern Tide",
+   "place": "harbor",
+   "place_title": "Harbor",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "dusk"
+    ],
+    "how": "dusk.",
+    "gate_text": "dusk"
+   },
+   "see": "the moored boats' lanterns ignite in a wave from the outer pier inward.",
+   "hear": "the harbor bell answers in three low tones.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the boat lanterns light in a wave from the outer pier inward",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Dusk. The lanterns on the moored boats light from the outer pier inward.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; lanterns are instanced emissive toggles on the existing boat meshes."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 3
+   }
+  },
+  {
+   "n": 4,
+   "id": "the-third-card",
+   "name": "The Third Card",
+   "place": "psych-desk",
+   "place_title": "Psych Desk",
+   "trigger": {
+    "kind": "sequence",
+    "gate": [],
+    "how": "sequence; visit the Psych Desk, then the Forge, then return to the Psych Desk.",
+    "gate_text": "none"
+   },
+   "see": "a third face-down card now lies on the desk, angled toward you.",
+   "hear": "a soft paper slide.",
+   "reward": {
+    "kind": "lore",
+    "text": "one fortune line of lore text on the third card",
+    "money": false,
+    "access": false,
+    "doc_text": "one fortune line of lore text; nothing monetary."
+   },
+   "clue": "A third card lies face down on the desk, turned toward you. Turn it to read the line.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the card mesh is already in the scene and toggles visible."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 4
+   }
+  },
+  {
+   "n": 5,
+   "id": "hammer-echo",
+   "name": "Hammer Echo",
+   "place": "forge",
+   "place_title": "Forge",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action sequence; strike the anvil three times within four seconds.",
+    "gate_text": "none"
+   },
+   "see": "the third strike throws its sparks in a higher arc.",
+   "hear": "the Forge answers with a perfect-fourth ring.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the third strike throws its sparks higher and the Forge rings back",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Three strikes on the anvil. The third throws its sparks higher.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the existing spark emitter takes a parameter change."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 5
+   }
+  },
+  {
+   "n": 6,
+   "id": "coinfall-chime",
+   "name": "Coinfall Chime",
+   "place": "mint",
+   "place_title": "Mint",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "day"
+    ],
+    "how": "day, within the noon hour.",
+    "gate_text": "day"
+   },
+   "see": "a shaft from the oculus lands on the coining press.",
+   "hear": "a chime sounds the pitch of the hour, one note per hour past dawn.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "light from the oculus lands on the press and the hour's chime sounds",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Noon. Light from the oculus lands on the press. The chime marks the hour.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the shaft is the existing volumetric light pass."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 6
+   }
+  },
+  {
+   "n": 7,
+   "id": "the-quiet-bell",
+   "name": "The Quiet Bell",
+   "place": "bourse",
+   "place_title": "Bourse",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action, only while no market sits open on screen.",
+    "gate_text": "none"
+   },
+   "see": "the ticker holds for three seconds.",
+   "hear": "a single bell tone, then silence.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the ticker holds for three seconds and one bell tone sounds",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "No market open. The ticker holds. One bell, then quiet.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the bell mesh and ticker plane already exist."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 7
+   }
+  },
+  {
+   "n": 8,
+   "id": "the-unplayed-game",
+   "name": "The Unplayed Game",
+   "place": "game-room",
+   "place_title": "Game Room",
+   "trigger": {
+    "kind": "sequence",
+    "gate": [],
+    "how": "sequence; play every table once in a single session.",
+    "gate_text": "none"
+   },
+   "see": "a dust cover lifts from a corner table, revealing a new board beneath the cloth, shell only and non-functional.",
+   "hear": "a cloth whisper and one soft thud.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "a dust cover lifts from the corner table and shows a board beneath, shell only, nothing to play",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Every table played. The dust cover lifts from the corner table and shows a board beneath.",
+   "cost": {
+    "draw_calls_added": 1,
+    "transient": true,
+    "new_textures": 0,
+    "text": "+1 transient draw call during the two-second lift; the cloth reuses the room's fabric texture; the scene stays under 150."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 8
+   }
+  },
+  {
+   "n": 9,
+   "id": "the-chalk-remembers",
+   "name": "The Chalk Remembers",
+   "place": "picks",
+   "place_title": "Picks",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action; drag a finger along the chalkboard.",
+    "gate_text": "none"
+   },
+   "see": "faint odds from earlier sessions surface beneath your trace, then fade.",
+   "hear": "chalk hiss.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "faint chalk from earlier sessions shows under your trace, then fades",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Your trace on the chalkboard. Faint chalk from earlier sessions shows beneath it, then fades.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the existing chalk decal layer drives the effect."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 9
+   }
+  },
+  {
+   "n": 10,
+   "id": "floodlight-bloom",
+   "name": "Floodlight Bloom",
+   "place": "stadium",
+   "place_title": "Stadium",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "night"
+    ],
+    "how": "night, on approach.",
+    "gate_text": "night"
+   },
+   "see": "the floodlight towers ignite one by one, washing the bowl in white.",
+   "hear": "a rising crowd bed, no voices.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the floodlight towers light one by one and wash the bowl in white",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Night, on approach. The floodlight towers come on one by one.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the towers are emissive toggles and bloom rides the existing post pass."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 10
+   }
+  },
+  {
+   "n": 11,
+   "id": "down-the-steps",
+   "name": "Down the Steps",
+   "place": "pit",
+   "place_title": "Pit",
+   "trigger": {
+    "kind": "sequence",
+    "gate": [],
+    "how": "sequence; descend the full stair without stopping.",
+    "gate_text": "none"
+   },
+   "see": "the forge-glow seams in the floor pulse under your feet.",
+   "hear": "the pulse lands in time with your footfalls.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the floor seams pulse in time with your footfalls",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Down the full stair without stopping. The floor seams pulse in time with your steps.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the pulse drives an existing emissive uniform."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 11
+   }
+  },
+  {
+   "n": 12,
+   "id": "the-long-shadow",
+   "name": "The Long Shadow",
+   "place": "center",
+   "place_title": "Center",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "dawn",
+     "dusk"
+    ],
+    "how": "dawn or dusk; stand in the spire's shadow line.",
+    "gate_text": "dawn, dusk"
+   },
+   "see": "the spire's shadow reaches the Gatehouse and your own shadow doubles in length.",
+   "hear": "the wind shifts register.",
+   "reward": {
+    "kind": "vantage",
+    "text": "the spire's shadow reaches the Gatehouse and your own shadow doubles in length",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Dawn or dusk, in the spire's shadow line. The shadow reaches the Gatehouse, and yours doubles.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the shadow pass already renders this."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 12
+   }
+  },
+  {
+   "n": 13,
+   "id": "pigeon-parliament",
+   "name": "Pigeon Parliament",
+   "place": "city",
+   "place_title": "City plaza",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action; tap the pigeons three times.",
+    "gate_text": "none"
+   },
+   "see": "the flock settles into a loose ring facing you for five seconds.",
+   "hear": "a soft cooing swell.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the flock settles into a ring facing you for five seconds",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Three taps on the pigeons. The flock settles into a ring, facing you.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the flock is one instanced draw and the formation is a transform update."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 13
+   }
+  },
+  {
+   "n": 14,
+   "id": "scaffold-song",
+   "name": "Scaffold Song",
+   "place": "builders",
+   "place_title": "Builders",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "day"
+    ],
+    "how": "day, at the top scaffold.",
+    "gate_text": "day"
+   },
+   "see": "the hanging rebar lengths sway almost imperceptibly.",
+   "hear": "they ring a pentatonic phrase that changes with the hour.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the hanging rebar rings a pentatonic phrase that changes with the hour",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Day, at the top scaffold. The hanging rebar sways and rings a phrase for the hour.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; audio only, the meshes stay static."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 14
+   }
+  },
+  {
+   "n": 15,
+   "id": "the-server-aurora",
+   "name": "The Server Aurora",
+   "place": "silicon-valley",
+   "place_title": "Silicon Valley",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "night"
+    ],
+    "how": "night.",
+    "gate_text": "night"
+   },
+   "see": "heat shimmer above the server stacks catches the moonlight in slow bands.",
+   "hear": "low fan harmonics, almost subsonic.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "heat shimmer above the server stacks catches the moonlight in slow bands",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Night. Heat shimmer above the server stacks catches the moonlight in slow bands.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the shimmer rides the existing heat-haze shader."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 15
+   }
+  },
+  {
+   "n": 16,
+   "id": "the-door-listens",
+   "name": "The Door Listens",
+   "place": "dulce",
+   "place_title": "Dulce, sealed, shell only",
+   "trigger": {
+    "kind": "action",
+    "gate": [],
+    "how": "action; knock on the door.",
+    "gate_text": "none"
+   },
+   "see": "the keyhole glows once, faintly, then goes dark.",
+   "hear": "a deep resonant answer from inside; the door never opens.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the keyhole glows once and goes dark; the door stays shut",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "A knock on the door. The keyhole glows once, then goes dark. The door stays shut.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; an emissive toggle on the existing door mesh."
+   },
+   "sealed": true,
+   "note": "Dulce stays sealed; this discovery never grants entry.",
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 16
+   }
+  },
+  {
+   "n": 17,
+   "id": "the-ferrymans-nod",
+   "name": "The Ferryman's Nod",
+   "place": "harbor",
+   "place_title": "Harbor",
+   "trigger": {
+    "kind": "sequence",
+    "gate": [
+     "dusk",
+     "dawn"
+    ],
+    "how": "sequence across day parts; ride the ferry once at dusk and once at dawn.",
+    "gate_text": "dusk then dawn"
+   },
+   "see": "on the second ride the ferryman nods to you by name in the subtitle line.",
+   "hear": "rope creak and water slap.",
+   "reward": {
+    "kind": "lore",
+    "text": "on the second ride the ferryman nods to you by name in the subtitle line",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Second ferry ride, dusk then dawn. The ferryman nods to you by name in the subtitle line.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the ferryman mesh is already in the scene."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 17
+   }
+  },
+  {
+   "n": 18,
+   "id": "the-empty-bench",
+   "name": "The Empty Bench",
+   "place": "courthouse",
+   "place_title": "Courthouse",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "night"
+    ],
+    "how": "night; sit on the steps.",
+    "gate_text": "night"
+   },
+   "see": "the great doors breathe, two centimeters open and closed.",
+   "hear": "one distant gavel tap.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the great doors breathe, two centimetres open and closed, and one gavel taps",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Night, on the steps. The great doors breathe, two centimetres open and closed.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the door rig already exists."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 18
+   }
+  },
+  {
+   "n": 19,
+   "id": "opening-cry",
+   "name": "Opening Cry",
+   "place": "bourse",
+   "place_title": "Bourse",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "dawn"
+    ],
+    "how": "dawn; be present on the floor.",
+    "gate_text": "dawn"
+   },
+   "see": "a ribbon of light runs the length of the trading floor.",
+   "hear": "the opening cry, three syllables.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "a ribbon of light runs the length of the trading floor and the opening cry sounds",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Dawn, on the floor. A ribbon of light runs the length of the trading floor. The opening cry sounds.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the ribbon is an emissive strip in the existing floor texture."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 19
+   }
+  },
+  {
+   "n": 20,
+   "id": "the-house-lights-low",
+   "name": "The House Lights Low",
+   "place": "game-room",
+   "place_title": "Game Room",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "night"
+    ],
+    "how": "night.",
+    "gate_text": "night"
+   },
+   "see": "the room falls to table lamps and the dice on the craps table hold a faint warmth-glow.",
+   "hear": "the room tone drops half an octave.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the room falls to table lamps and the dice hold a faint warm glow",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Night. The room falls to table lamps. The dice on the craps table hold a faint glow.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the lighting is a parameter change on existing lights."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 20
+   }
+  },
+  {
+   "n": 21,
+   "id": "the-board-resets",
+   "name": "The Board Resets",
+   "place": "picks",
+   "place_title": "Picks",
+   "trigger": {
+    "kind": "time",
+    "gate": [
+     "dusk"
+    ],
+    "how": "dusk.",
+    "gate_text": "dusk"
+   },
+   "see": "every slate on the board flips in a wave; one lands face-down, tomorrow's first fixture, lore only.",
+   "hear": "a ripple of slate clicks.",
+   "reward": {
+    "kind": "lore",
+    "text": "the slates flip in a wave and one lands face down: tomorrow's first fixture, lore only",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Dusk. Every slate on the board flips in a wave. One lands face down: tomorrow's first fixture.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the flip is a UV animation on the existing board mesh and the chalk texture is reused."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 21
+   }
+  },
+  {
+   "n": 22,
+   "id": "the-seventh-lap",
+   "name": "The Seventh Lap",
+   "place": "stadium",
+   "place_title": "Stadium",
+   "trigger": {
+    "kind": "sequence",
+    "gate": [],
+    "how": "sequence; walk the full concourse loop without sprinting.",
+    "gate_text": "none"
+   },
+   "see": "the scoreboard shows your lap time to the hundredth, local display only.",
+   "hear": "one soft tone as the time lands.",
+   "reward": {
+    "kind": "cosmetic",
+    "text": "the scoreboard shows your lap time to the hundredth, local display only",
+    "money": false,
+    "access": false,
+    "doc_text": null
+   },
+   "clue": "Full concourse loop, no sprinting. The scoreboard shows your lap time.",
+   "cost": {
+    "draw_calls_added": 0,
+    "transient": false,
+    "new_textures": 0,
+    "text": "+0 draw calls; the scoreboard plane already exists."
+   },
+   "sealed": false,
+   "note": null,
+   "source": {
+    "doc": "Jake Day 3 discovery doc",
+    "ts": "1792763093.868939",
+    "sha256_prefix": "465aa943",
+    "part": 22
+   }
+  }
+ ]
+}

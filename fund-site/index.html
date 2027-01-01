@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Front Door — Pinnacle 44</title>
+<meta name="description" content="Pinnacle 44 — a firm that contains a world. The World, Portfolio, Desk and Vault, under one roof.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-front">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ══════════ PERMANENT CHROME — the portfolio header strip ══════════ -->
+<header class="strip" role="banner">
+  <a class="brand" href="index.html" aria-label="Pinnacle 44 — front door">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">PINNACLE&nbsp;44</span>
+  </a>
+  <dl class="strip-figures" aria-label="Portfolio summary">
+    <div class="fig"><dt>Total value</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Day P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Total P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>As of</dt><dd class="nodata">NO DATA</dd></div>
+  </dl>
+  <div class="strip-end">
+    <span class="market-state"><span class="dot dot-closed" aria-hidden="true"></span>Feed not connected</span>
+  </div>
+</header>
+
+<!-- ══════════ TRANSIT RAIL — four doors + James ══════════ -->
+<nav class="rail" aria-label="Doors">
+  <ol class="line">
+    <li class="station "><a href="world.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">World</span><span class="st-sub">Oceania · SIM</span></a></li>
+    <li class="station "><a href="portfolio.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Portfolio</span><span class="st-sub">The trust surface</span></a></li>
+    <li class="station "><a href="desk.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Desk</span><span class="st-sub">Markets &amp; trades</span></a></li>
+    <li class="station "><a href="vault.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Vault</span><span class="st-sub">Records · Locked</span></a></li>
+    <li class="station station-james "><a href="james.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">James</span><span class="st-sub">In training</span></a></li>
+  </ol>
+</nav>
+
+<main id="main">
+<!-- ══════════ THE ARRIVAL ══════════ -->
+<section class="hero" aria-label="Arrival — Oceania at night, in the rain">
+  <div class="hero-sky" aria-hidden="true"></div>
+  <div class="hero-city" id="heroCity" aria-hidden="true">
+    <div class="plane plane-far"><img src="assets/img/city-back.webp" alt="" width="1920" height="1080"></div>
+    <div class="plane plane-mid"><img src="assets/img/city-front.webp" alt="" width="1920" height="1080"></div>
+    <div class="plane plane-fg"><img src="assets/img/plates/foreground-1440.webp" alt="" width="1440" height="810"></div>
+  </div>
+  <canvas id="hero3d" aria-hidden="true"></canvas>
+  <div class="hero-fog" aria-hidden="true"></div>
+  <div class="hero-street" aria-hidden="true"></div>
+  <canvas class="rain" data-rain aria-hidden="true"></canvas>
+
+  <div class="hero-inner">
+    <p class="hero-kicker"><span class="tick" aria-hidden="true"></span>Est. 2026 · Oceania — New York — The Firm</p>
+    <h1>Pinnacle <span class="n44">4<em>4</em></span></h1>
+    <p class="hero-sub">A firm that contains a world. Behind this door: <strong>a living city</strong>, a portfolio kept to an institutional standard, a working desk, and the records of everything — in the rain, at night, on the record.</p>
+    <div class="hero-cta">
+      <a class="btn btn-signal" href="world.html">Enter the World <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn" href="portfolio.html">The Portfolio <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <!-- telescreen tape — the Bourse rides the band, never cards -->
+  <div class="tape" role="region" aria-label="Bourse tape — simulation">
+    <div class="tape-row">
+      <span class="tape-label">Bourse · SIM</span>
+      <div class="tape-view"><div class="tape-track" id="tapeTrack">
+        <span class="tape-item"><b>TAPE</b> <span class="nodata">LOADING</span></span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ THE FOUR DOORS + JAMES ══════════ -->
+<section class="section wrap" aria-label="The doors">
+  <div class="sec-head">
+    <span class="sec-no">01</span>
+    <h2 class="sec-title">Choose a door</h2>
+    <p class="sec-note">Four doors, one firm. Everything the firm operates stands behind one of them — nothing is a tab among tabs.</p>
+  </div>
+  <div class="doors">
+    <a class="door door-wide door-city" href="world.html" style="background-image:url('assets/img/city-front.webp')">
+      <span class="door-no">DOOR 01</span>
+      <span class="door-meta badge badge-sim">SIM · Solari</span>
+      <h3>World</h3>
+      <p>Oceania, the living city — 49 boroughs, a working Bourse, and every citizen on the record. The firm made visible.</p>
+      <span class="door-go">Enter <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="door door-narrow" href="portfolio.html">
+      <span class="door-no">DOOR 02</span>
+      <span class="door-meta badge badge-real">REAL</span>
+      <h3>Portfolio</h3>
+      <p>Value, positions, allocation, performance and risk — stated plainly, reconciled, and readable in five seconds.</p>
+      <span class="door-go">Enter <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="door door-half" href="desk.html">
+      <span class="door-no">DOOR 03</span>
+      <span class="door-meta badge badge-real">REAL</span>
+      <h3>Desk</h3>
+      <p>The working surface. Markets, picks and the trades ledger — density welcome, decoration not.</p>
+      <span class="door-go">Enter <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="door door-half" href="james.html">
+      <span class="door-no">DOOR 05</span>
+      <span class="door-meta badge">In training</span>
+      <h3>James</h3>
+      <p>The firm's from-zero mind, raised on a library and the owner's words. His training, shown — not described.</p>
+      <span class="door-go">Meet him <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="door door-wide" href="vault.html">
+      <span class="door-no">DOOR 04</span>
+      <span class="door-meta badge badge-lock">Locked</span>
+      <h3>Vault</h3>
+      <p>The records room. It stays locked until its contents are real — an honest locked door, never a furnished fiction.</p>
+      <span class="door-go">Approach <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ══════════ TODAY ══════════ -->
+<section class="section wrap" aria-label="Today">
+  <div class="sec-head">
+    <span class="sec-no">02</span>
+    <h2 class="sec-title">Today</h2>
+    <p class="sec-note">Three questions, answered in order. Nothing else competes with them.</p>
+  </div>
+  <div class="today">
+    <article class="panel panel-pad">
+      <p class="q">Question 01</p>
+      <h3>What is the firm worth?</h3>
+      <p style="font-size:34px;margin:10px 0 6px"><span class="nodata" style="font-size:22px">NO DATA</span></p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.65">The valuation feed is not connected. When it is, this panel and the header strip will carry the same figure, in both registers, reconciled to the positions table.</p>
+    </article>
+    <article class="panel panel-pad">
+      <p class="q">Question 02 · The World</p>
+      <h3>What changed today?</h3>
+      <ul class="feed-list" id="todayFeed">
+        <li><span class="ft" style="color:var(--faint)">Reading the city feed…</span></li>
+      </ul>
+      <p style="margin-top:14px"><span class="badge badge-sim">SIM · Solari</span></p>
+    </article>
+    <article class="panel panel-pad">
+      <p class="q">Question 03</p>
+      <h3>What needs the owner?</h3>
+      <p style="font-size:34px;margin:10px 0 6px"><span class="nodata" style="font-size:22px">NO DATA</span></p>
+      <p style="color:var(--muted);font-size:14px;line-height:1.65">The approvals feed is not connected. Decisions awaiting the owner will appear here, and nowhere else, the moment the desk is wired.</p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <p class="foot-name">PINNACLE 44</p>
+      <p class="foot-line">A firm that contains a world.</p>
+    </div>
+    <nav class="foot-col" aria-label="Doors">
+      <h3>Doors</h3>
+      <a href="world.html">World — Oceania</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="desk.html">Desk</a>
+      <a href="vault.html">Vault</a>
+      <a href="james.html">James</a>
+    </nav>
+    <div class="foot-col">
+      <h3>Provenance</h3>
+      <p>Real-money figures appear only when a live feed is connected. Colony figures are simulation, denominated in Solari, and always carry the SIM mark. An empty surface says so — nothing on this site is estimated, cached, or invented.</p>
+    </div>
+    <div class="foot-col">
+      <h3>The firm</h3>
+      <p>Pinnacle 44 is a private firm. This site is its working premises: the World, the portfolio, the desk, and the records room, under one roof and one art direction.</p>
+    </div>
+  </div>
+  <p class="foot-legal">Pinnacle 44 is a private firm. This site is its working premises, published for the firm and its principals. Nothing here is an offer, a solicitation, or investment advice. Real-money figures appear only from the firm’s own connected feeds, each with its source and as-of time; simulation figures are denominated in Solari and always carry the SIM mark. Past performance does not guarantee future results. Hypothetical and scenario figures, where shown, are labelled as such and ship with their method.</p>
+    <div class="foot-base">
+    <span>© 2026 Pinnacle 44</span>
+    <span class="foot-sep" aria-hidden="true">·</span>
+    <span>guardian.pinnacle-44.com</span>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/rain.js"></script><script src="assets/js/front.js"></script><script src="assets/js/hero.js"></script><script type="importmap">{"imports":{"three":"./assets/js/three.module.js","three/addons/":"./assets/js/"}}</script><script type="module" src="assets/js/hero3d.js"></script>
+</body>
+</html>

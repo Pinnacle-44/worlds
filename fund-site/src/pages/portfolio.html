@@ -1,0 +1,141 @@
+<!-- ══════════ PORTFOLIO — the trust surface ══════════ -->
+<div class="wrap">
+  <div class="page-head">
+    <p class="eyebrow"><span class="no">02</span> The Firm · Money Door</p>
+    <h1 class="mega">Portfolio</h1>
+    <p class="lede">The trust surface. <strong>Value, positions, allocation, performance and risk</strong> — every figure reconciled to the same ledger, every method stated, nothing rounded into a story. This page ships only when its numbers reconcile; until the feed is connected, it says so.</p>
+  </div>
+
+  <!-- summary band -->
+  <section class="section" style="padding-top:44px" aria-label="Summary">
+    <div class="tiles">
+      <div class="tile"><dt>Total value</dt><dd class="dash">—</dd><p class="tile-note">No data. The header strip carries this same figure on every surface.</p></div>
+      <div class="tile"><dt>Day P&amp;L</dt><dd class="dash">—</dd><p class="tile-note">No data. Today's clock. Dollars and percent, once the feed is live.</p></div>
+      <div class="tile"><dt>Total P&amp;L</dt><dd class="dash">—</dd><p class="tile-note">No data. The second clock — since purchase, position by position.</p></div>
+      <div class="tile"><dt>Cash</dt><dd class="dash">—</dd><p class="tile-note">No data. Settled cash, stated separately from buying power.</p></div>
+      <div class="tile"><dt>Buying power</dt><dd class="dash">—</dd><p class="tile-note">No data. On tap in the strip; unsettled funds shown apart.</p></div>
+    </div>
+  </section>
+
+  <!-- positions — the hero -->
+  <section class="section" aria-label="Positions">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2 class="sec-title">Positions</h2>
+      <p class="sec-note">The hero of this surface. Totals reconcile to the header strip — top and bottom, every time.</p>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Holdings</span>
+        <span class="badge badge-real">REAL</span>
+        <span class="spacer"></span>
+        <span class="panel-sub">Sortable · Searchable · Every row opens its chart, research and ticket</span>
+      </div>
+      <div style="overflow-x:auto">
+      <table class="data" aria-label="Positions">
+        <thead><tr>
+          <th scope="col">Symbol</th><th scope="col">Quantity</th><th scope="col">Last price</th>
+          <th scope="col">Today G/L</th><th scope="col">Cost basis</th><th scope="col">Total G/L</th>
+          <th scope="col">Market value</th><th scope="col">Weight</th>
+        </tr></thead>
+        <tbody>
+          <tr><td colspan="8" style="text-align:center;padding:0">
+            <div class="empty">
+              <span class="empty-mark">NO DATA</span>
+              <p><strong>No positions to display.</strong> The positions feed is not connected, and this table does not estimate, cache, or carry forward a single figure. When the feed lands, every row here will open its trade ticket, chart, research and lots.</p><div class="empty-meta">Source: firm positions service · As of — <button class="retry" type="button" data-retry>Retry</button></div>
+            </div>
+          </td></tr>
+        </tbody>
+        <tfoot><tr>
+          <td>Total</td><td>—</td><td>—</td><td><span class="nodata">NO DATA</span></td>
+          <td>—</td><td><span class="nodata">NO DATA</span></td><td><span class="nodata">NO DATA</span></td><td>—</td>
+        </tr></tfoot>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- allocation + performance -->
+  <section class="section" aria-label="Allocation and performance">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2 class="sec-title">Allocation &amp; performance</h2>
+      <p class="sec-note">Allocation is always shown against the benchmark. Performance is labelled by method — time-weighted and money-weighted, never blended.</p>
+    </div>
+    <div class="split" style="grid-template-columns:1fr 1fr">
+      <div class="panel">
+        <div class="panel-head"><span class="panel-title">Allocation</span><span class="spacer"></span><span class="panel-sub">Area = weight · Colour = today</span></div>
+        <div class="empty">
+          <span class="empty-mark">NO DATA</span>
+          <p><strong>No allocation to draw.</strong> The treemap renders from the same positions feed as the table above — one source, one truth. In the World, this same allocation is the city itself: district footprint for sector weight, building height for position weight.</p><div class="empty-meta">Source: firm positions service · As of — <button class="retry" type="button" data-retry>Retry</button></div>
+        </div>
+        <div class="panel-pad" style="border-top:1px solid var(--line-soft);display:grid;grid-template-columns:1fr 1fr;gap:18px">
+          <div><p class="q" style="font-size:11px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;margin-bottom:6px">Top-10 weight</p><span class="nodata">NO DATA</span></div>
+          <div><p class="q" style="font-size:11px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;margin-bottom:6px">Largest position</p><span class="nodata">NO DATA</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><span class="panel-title">Performance</span><span class="spacer"></span><span class="panel-sub">vs benchmark</span></div>
+        <div class="panel-pad" style="padding-bottom:0">
+          <div style="display:flex;gap:6px;flex-wrap:wrap" role="tablist" aria-label="Period">
+            <span class="badge" style="color:var(--snow);border-color:var(--line-strong)">1D</span><span class="badge">1W</span><span class="badge">1M</span><span class="badge">3M</span><span class="badge">6M</span><span class="badge">YTD</span><span class="badge">1Y</span><span class="badge">3Y</span><span class="badge">5Y</span><span class="badge">All</span>
+          </div>
+        </div>
+        <div class="empty" style="padding-top:30px">
+          <span class="empty-mark">NO DATA</span>
+          <p><strong>No curve to draw.</strong> The equity curve, its benchmark overlay, and the bridge — starting value + flows + gain − fees = ending value — all render from the reconciled ledger, or not at all.</p><div class="empty-meta">Source: firm positions service · As of — <button class="retry" type="button" data-retry>Retry</button></div>
+        </div>
+        <div class="panel-pad" style="border-top:1px solid var(--line-soft);display:grid;grid-template-columns:1fr 1fr;gap:18px">
+          <div><p style="font-size:11px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;margin-bottom:6px">Time-weighted return</p><span class="nodata">NO DATA</span></div>
+          <div><p style="font-size:11px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;margin-bottom:6px">Money-weighted return</p><span class="nodata">NO DATA</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- risk -->
+  <section class="section" aria-label="Risk">
+    <div class="sec-head">
+      <span class="sec-no">03</span>
+      <h2 class="sec-title">Risk</h2>
+      <p class="sec-note">Risk as numbers and numbered scenarios — never adjectives. One click from the summary, always.</p>
+    </div>
+    <div class="tiles" style="margin-bottom:18px">
+      <div class="tile"><dt>Volatility</dt><dd class="dash">—</dd><p class="tile-note">No data. Annualised, trailing window stated with the figure.</p></div>
+      <div class="tile"><dt>Sharpe ratio</dt><dd class="dash">—</dd><p class="tile-note">No data. Against the stated risk-free rate.</p></div>
+      <div class="tile"><dt>Beta</dt><dd class="dash">—</dd><p class="tile-note">No data. Against the benchmark named above.</p></div>
+      <div class="tile"><dt>Max drawdown</dt><dd class="dash">—</dd><p class="tile-note">No data. Peak to trough, dates stated.</p></div>
+      <div class="tile"><dt>VaR 95</dt><dd class="dash">—</dd><p class="tile-note">No data. One-day, method stated with the figure.</p></div>
+    </div>
+    <div class="split" style="grid-template-columns:1fr 1fr">
+      <div class="panel panel-pad">
+        <p class="q" style="font-size:11px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;font-family:var(--font-data);font-weight:600">Scenario 01</p>
+        <h3 style="font-family:var(--font-display);font-weight:500;font-size:21px;letter-spacing:.06em;text-transform:uppercase;margin:10px 0 8px">Equities down 10%</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.65">Impact estimated through portfolio beta against the benchmark. Method and window ship with the number.</p>
+        <p style="margin-top:16px;font-size:15px">Estimated impact&nbsp;&nbsp;<span class="nodata">NO DATA</span></p>
+      </div>
+      <div class="panel panel-pad">
+        <p class="q" style="font-size:11px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;font-family:var(--font-data);font-weight:600">Scenario 02</p>
+        <h3 style="font-family:var(--font-display);font-weight:500;font-size:21px;letter-spacing:.06em;text-transform:uppercase;margin:10px 0 8px">Rates up 200 bp</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.65">Impact estimated through duration and rate-sensitive holdings. Method and window ship with the number.</p>
+        <p style="margin-top:16px;font-size:15px">Estimated impact&nbsp;&nbsp;<span class="nodata">NO DATA</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- trust block -->
+  <section class="section" aria-label="Trust and provenance">
+    <div class="sec-head">
+      <span class="sec-no">04</span>
+      <h2 class="sec-title">Trust block</h2>
+    </div>
+    <div class="panel panel-pad" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px">
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Holdings as of</h4><span class="nodata">NO DATA</span></div>
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Price source</h4><p style="font-size:14px;color:var(--mist)">Not connected. No price on this page is indicative, delayed, or borrowed.</p></div>
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Valuation method</h4><p style="font-size:14px;color:var(--mist)">Last trade, reconciled to the ledger, stated in full when the feed lands.</p></div>
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Fee treatment</h4><p style="font-size:14px;color:var(--mist)">Returns shown net of fees in the bridge, gross nowhere without a label.</p></div>
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Export</h4><button class="btn" disabled title="Available when the positions feed is connected">CSV export</button><p style="font-size:12.5px;color:var(--faint);margin-top:10px">Enabled when there are holdings to export.</p></div>
+      <div><h4 style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Activity history</h4><p style="font-size:14px;color:var(--mist)">Every fill, flow and fee — on the <a href="desk.html" style="color:var(--cyan)">Desk ledger</a>, in full.</p></div>
+    </div>
+  </section>
+</div>

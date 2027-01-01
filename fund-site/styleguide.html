@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Styleguide — Pinnacle 44</title>
+<meta name="description" content="The Pinnacle 44 design system on one page — the visual baseline for every surface.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-firm">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ══════════ PERMANENT CHROME — the portfolio header strip ══════════ -->
+<header class="strip" role="banner">
+  <a class="brand" href="index.html" aria-label="Pinnacle 44 — front door">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">PINNACLE&nbsp;44</span>
+  </a>
+  <dl class="strip-figures" aria-label="Portfolio summary">
+    <div class="fig"><dt>Total value</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Day P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Total P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>As of</dt><dd class="nodata">NO DATA</dd></div>
+  </dl>
+  <div class="strip-end">
+    <span class="market-state"><span class="dot dot-closed" aria-hidden="true"></span>Feed not connected</span>
+  </div>
+</header>
+
+<!-- ══════════ TRANSIT RAIL — four doors + James ══════════ -->
+<nav class="rail" aria-label="Doors">
+  <ol class="line">
+    <li class="station "><a href="world.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">World</span><span class="st-sub">Oceania · SIM</span></a></li>
+    <li class="station "><a href="portfolio.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Portfolio</span><span class="st-sub">The trust surface</span></a></li>
+    <li class="station "><a href="desk.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Desk</span><span class="st-sub">Markets &amp; trades</span></a></li>
+    <li class="station "><a href="vault.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Vault</span><span class="st-sub">Records · Locked</span></a></li>
+    <li class="station station-james "><a href="james.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">James</span><span class="st-sub">In training</span></a></li>
+  </ol>
+</nav>
+
+<main id="main">
+<main id="main">
+  <div class="page-head wrap">
+    <p class="eyebrow"><span class="no">§</span> THE DESIGN SYSTEM · ONE PAGE</p>
+    <h1 class="mega">STYLEGUIDE</h1>
+    <p class="lede">The visual baseline for the whole site — every primitive in its states, on one page. If a surface disagrees with this page, the surface is wrong. Tokens live in <strong>assets/css/site.css</strong>; type is Oswald (ministry display), Inter (UI), IBM Plex Mono (data).</p>
+  </div>
+
+  <section class="section wrap" aria-label="Type">
+    <div class="sec-head"><span class="sec-no">01</span><h2 class="sec-title">Type</h2></div>
+    <p class="mega" style="font-size:64px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.01em">Ministry Display 44</p>
+    <p style="font-size:17px;color:var(--mist);max-width:60ch;margin-top:12px">Inter body — the quick brown fox jumps over the lazy dog. Figures in data type are tabular: <span class="num">1,234,567.89 · 0.2645 · 117,480</span></p>
+    <p class="eyebrow" style="margin-top:14px"><span class="no">02</span> EYEBROW · NUMBERED · RULED</p>
+  </section>
+
+  <section class="section wrap" aria-label="Controls and marks">
+    <div class="sec-head"><span class="sec-no">02</span><h2 class="sec-title">Controls &amp; marks</h2></div>
+    <p style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <a class="btn btn-signal" href="#">Signal action <span class="arr">→</span></a>
+      <a class="btn" href="#">Quiet action <span class="arr">→</span></a>
+      <button class="btn" type="button" disabled>Disabled</button>
+      <span class="badge badge-sim">SIM · Solari</span>
+      <span class="badge badge-real">REAL</span>
+      <span class="badge badge-lock">LOCKED</span>
+      <span class="tick gain">▲ gain</span><span class="tick loss">▼ loss</span>
+    </p>
+    <p style="color:var(--muted);font-size:13.5px;margin-top:12px;max-width:64ch">Green and red appear only on P&amp;L. Everywhere else, colour is state: sky for information, amber for SIM money and caution, signal red for the one primary action and the current station.</p>
+  </section>
+
+  <section class="section wrap" aria-label="Table and states">
+    <div class="sec-head"><span class="sec-no">03</span><h2 class="sec-title">Table &amp; the five states</h2></div>
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Data table</span><span class="badge badge-real">REAL</span><p class="panel-note">12px uppercase heads · 40–44px rows · tabular numerals</p></div>
+      <div style="overflow-x:auto">
+      <table class="data" aria-label="Styleguide table">
+        <thead><tr><th scope="col">Symbol / Name</th><th scope="col" style="text-align:right">Quantity</th><th scope="col" style="text-align:right">Last</th><th scope="col" style="text-align:right">Day change</th></tr></thead>
+        <tbody>
+          <tr><td colspan="4" style="text-align:center;padding:0">
+            <div class="empty">
+              <span class="empty-mark">NO DATA</span>
+              <p><strong>The no-data state is designed, never bare.</strong> It says why, names its source, and offers the retry — the honest stub pattern for every unconnected surface on this site.</p>
+              <div class="empty-meta">Source: named source · As of — <button class="retry" type="button" data-retry>Retry</button></div>
+            </div>
+          </td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <p style="color:var(--muted);font-size:13.5px;margin-top:14px;max-width:64ch">The other four states: loading renders a skeleton at final row heights after 100ms; first-use is positive with one primary action; no-results restates the filters with a clear path; error speaks plainly, names what still works, and carries a reference in mono. Success confirms with an ID and a timestamp.</p>
+  </section>
+</main>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <p class="foot-name">PINNACLE 44</p>
+      <p class="foot-line">A firm that contains a world.</p>
+    </div>
+    <nav class="foot-col" aria-label="Doors">
+      <h3>Doors</h3>
+      <a href="world.html">World — Oceania</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="desk.html">Desk</a>
+      <a href="vault.html">Vault</a>
+      <a href="james.html">James</a>
+    </nav>
+    <div class="foot-col">
+      <h3>Provenance</h3>
+      <p>Real-money figures appear only when a live feed is connected. Colony figures are simulation, denominated in Solari, and always carry the SIM mark. An empty surface says so — nothing on this site is estimated, cached, or invented.</p>
+    </div>
+    <div class="foot-col">
+      <h3>The firm</h3>
+      <p>Pinnacle 44 is a private firm. This site is its working premises: the World, the portfolio, the desk, and the records room, under one roof and one art direction.</p>
+    </div>
+  </div>
+  <p class="foot-legal">Pinnacle 44 is a private firm. This site is its working premises, published for the firm and its principals. Nothing here is an offer, a solicitation, or investment advice. Real-money figures appear only from the firm’s own connected feeds, each with its source and as-of time; simulation figures are denominated in Solari and always carry the SIM mark. Past performance does not guarantee future results. Hypothetical and scenario figures, where shown, are labelled as such and ship with their method.</p>
+    <div class="foot-base">
+    <span>© 2026 Pinnacle 44</span>
+    <span class="foot-sep" aria-hidden="true">·</span>
+    <span>guardian.pinnacle-44.com</span>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

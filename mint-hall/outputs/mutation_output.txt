@@ -1,0 +1,37 @@
+$ python3 mut_d19.py
+KILLED   doors never open               by fly-in: forecourt -> steel doors -> nave -> press, exactly 5; fly-in: the walk only passes when the doors really open (lea
+KILLED   doors swing inward             by fly-in: the walk only passes when the doors really open (lea
+KILLED   doors open late                by fly-in: forecourt -> steel doors -> nave -> press, exactly 5; fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced mot +1 more
+KILLED   skip leaves the doors shut     by fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced mot
+KILLED   lintel down to 2.8 m           by fly-in: forecourt -> steel doors -> nave -> press, exactly 5
+KILLED   a column in the nave           by fly-in: forecourt -> steel doors -> nave -> press, exactly 5
+KILLED   no door waypoints              by fly-in: forecourt -> steel doors -> nave -> press, exactly 5
+KILLED   ends at the press              by fly-in: forecourt -> steel doors -> nave -> press, exactly 5
+KILLED   coins stay at low              by D3 frame_budget wiring: slow p95 flips the Mint to its low f; low fallback: counts printed, below high on every bar
+KILLED   shadow map 1024                by discovery: fires once on entering the gate, re-arms when it ; high budget: counts printed and pinned +1 more
+KILLED   board not an atlas             by discovery: fires once on entering the gate, re-arms when it ; high budget: counts printed and pinned +1 more
+KILLED   oculus sun off the press       by the one shadow caster is the oculus sun aimed at the press: 
+KILLED   hall lamp casts the shadow     by D3 frame_budget wiring: slow p95 flips the Mint to its low f; discovery: fires once on entering the gate, re-arms when it  +2 more
+KILLED   lamps ignore the heartbeat     by signal follows the heartbeat only: the die lamp and the hall
+KILLED   die lamp always lit            by signal follows the heartbeat only: the die lamp and the hall
+KILLED   shaft is a solid               by the shaft is a light volume: not a solid, no shadow, not in 
+KILLED   shaft in the decor             by D3 frame_budget wiring: slow p95 flips the Mint to its low f; low fallback: counts printed, below high on every bar +1 more
+KILLED   shaft casts a shadow           by D3 frame_budget wiring: slow p95 flips the Mint to its low f; discovery: fires once on entering the gate, re-arms when it  +2 more
+KILLED   noon adds a draw               by discovery: fires once on entering the gate, re-arms when it 
+KILLED   sun ignores noon               by discovery: fires once on entering the gate, re-arms when it 
+KILLED   noon hour runs to 14           by discovery: fires once on entering the gate, re-arms when it ; noon gate: day part "day", 12 <= hour < 13, camera inside th
+KILLED   noon starts after 12           by noon gate: day part "day", 12 <= hour < 13, camera inside th
+KILLED   any day part                   by noon gate: day part "day", 12 <= hour < 13, camera inside th
+KILLED   presence not needed            by discovery: fires once on entering the gate, re-arms when it ; noon gate: day part "day", 12 <= hour < 13, camera inside th +1 more
+KILLED   forecourt counts as inside     by discovery: fires once on entering the gate, re-arms when it 
+KILLED   chime every frame              by discovery: fires once on entering the gate, re-arms when it ; sound hooks (stub): door cue once as the leaves start, chime
+KILLED   chime never re-arms            by discovery: fires once on entering the gate, re-arms when it 
+KILLED   chime at the door              by discovery: fires once on entering the gate, re-arms when it ; sound hooks (stub): door cue once as the leaves start, chime
+KILLED   hours past dawn dropped        by sound hooks (stub): door cue once as the leaves start, chime; sound hooks against D18: mint door is steel, row 6 plays at 
+KILLED   door cue every frame           by sound hooks (stub): door cue once as the leaves start, chime
+KILLED   door cue on a skip             by sound hooks (stub): door cue once as the leaves start, chime
+KILLED   door cue says close            by sound hooks (stub): door cue once as the leaves start, chime; sound hooks against D18: mint door is steel, row 6 plays at 
+KILLED   no door for the fly pass       by sound hooks (stub): door cue once as the leaves start, chime; sound hooks against D18: mint door is steel, row 6 plays at 
+mutants 33, valid 33, killed 33, survived 0, 25.5 s wall
+python3 mut_d19.py  23.47s user 7.40s system 25.56 total (wall)
+exit 0

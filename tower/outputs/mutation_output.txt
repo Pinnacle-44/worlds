@@ -1,0 +1,22 @@
+KILLED   shadow pass dropped
+KILLED   draw gate inclusive
+KILLED   texture gate inclusive
+KILLED   mips ignored
+KILLED   hidden counted
+KILLED   empty instances counted
+KILLED   groups ignored
+KILLED   only .map counted
+KILLED   low keeps shadows
+KILLED   low keeps decor
+KILLED   low DPR 2
+KILLED   old placeholder leaked
+KILLED   caller art disposed
+KILLED   heartbeat lenient
+KILLED   no hitch clamp
+KILLED   no float snap
+KILLED   reduced motion ignored
+KILLED   no WebGL goes 3D
+KILLED   mullion in the door
+KILLED   no slow-down waypoint
+mutants 20, killed 20, survived 0
+exit 0

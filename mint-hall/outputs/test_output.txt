@@ -1,0 +1,35 @@
+$ node --test test_mint.mjs
+COUNTS mint high: draws 34 (main 24 + shadow 10) /150, textures 4, texture bytes 50331644 = 48.000 MB /256, PASS
+COUNTS mint low: draws 19 (main 19 + shadow 0) /150, textures 3, texture bytes 2097148 = 2.000 MB /256, PASS
+D3 WIRE mint: p95 20 ms > 16.8 -> low; draws 34 -> 19, peak 48.000 MB
+FLYIN mint: frames 300, solids 360, max step 0.744 m, max step within 2 m of the door 0.192 m, door crossing 0.00,3.00,18.01, min clearance 1.600 m at 0.00,3.00,18.39, closest leaf 1.900 m, doors open 1 at 3 m out
+D18 HOOKS mint: door door_steel_open (steel), chime 7 plays (6 chime_hour at 6 h past dawn), door pass frame 142, arrive true, muted engine opened 0 contexts, 0 fetches
+✔ three.js r186 and D16 place_core.js pinned by sha256 (1.55966ms)
+✔ high budget: counts printed and pinned (40.823384ms)
+✔ low fallback: counts printed, below high on every bar (27.959128ms)
+✔ runtime switch matches a fresh build both ways; high placeholders are freed (65.033736ms)
+✔ gate: oversize Phantom art on the ledger board fails the place (7.787657ms)
+✔ start quality and renderer settings (2.979742ms)
+✔ the one shadow caster is the oculus sun aimed at the press: on at high (2048), off at low (43.123005ms)
+✔ signal follows the heartbeat only: the die lamp and the hall lamps light for an exact "ok" (51.191183ms)
+✔ dispose frees owned GPU objects, never caller art (6.82345ms)
+✔ fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced motion and skip land on the end pose with the doors open (32.367354ms)
+✔ D3 frame_budget wiring: slow p95 flips the Mint to its low fallback (31.645641ms)
+✔ fly-in: forecourt -> steel doors -> nave -> press, exactly 5 s at 60 fps, 15 cm clear of every solid, moving leaves included (93.29552ms)
+✔ fly-in: the walk only passes when the doors really open (leaves held shut are caught) (57.43941ms)
+✔ D17 row 6 is the Mint noon discovery this place implements, carried verbatim (1.036756ms)
+✔ noon gate: day part "day", 12 <= hour < 13, camera inside the hall; anything else is closed (0.509274ms)
+✔ discovery: fires once on entering the gate, re-arms when it closes; shaft and sun follow; +0 draws, +0 textures (28.728493ms)
+✔ the shaft is a light volume: not a solid, no shadow, not in the decor (so it stays at low) (2.091899ms)
+✔ sound hooks (stub): door cue once as the leaves start, chime once at noon; none on reduced motion or an early skip (48.346143ms)
+✔ sound hooks against D18: mint door is steel, row 6 plays at the trigger; real world_sound engine (muted) routes them (44.141804ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 781.312009
+node --test test_mint.mjs  0.71s user 0.21s system 0.84 total (wall)
+exit 0

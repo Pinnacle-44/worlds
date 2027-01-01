@@ -1,0 +1,45 @@
+$ node --test test_observatory.mjs
+COUNTS observatory high, sky NO DATA: draws 23 (main 16 + shadow 7) /150, textures 4, texture bytes 50331644 = 48.000 MB /256, PASS
+COUNTS observatory high, sky full 288 stars: draws 35 (main 28 + shadow 7) /150, textures 4, texture bytes 50331644 = 48.000 MB /256, PASS
+COUNTS observatory low, sky NO DATA: draws 12 (main 12 + shadow 0) /150, textures 3, texture bytes 2097148 = 2.000 MB /256, PASS
+COUNTS observatory low, sky full 288 stars: draws 24 (main 24 + shadow 0) /150, textures 3, texture bytes 2097148 = 2.000 MB /256, PASS
+FLYIN observatory: frames 300, solids 353 (50848 static triangles), max step 0.736 m, max step within 2 m of the dome 0.115 m, slit crossing 0.00,5.20,7.80 (azimuth 0.0 deg), min clearance 1.409 m at 0.00,5.07,6.78, closest shutter 2.976 m, slit open 1 at 3 m out
+SKY observatory: 288 slots on r 7.4 m, min star spacing 0.448 m, pick tolerance 0.25 m
+D3 WIRE observatory (row tower): p95 20 ms > 16.8 -> low; draws 35 -> 24, peak 48.000 MB; 16.7 ms frames stay high
+D18 HOOKS observatory: shutter door_steel_open (steel), discoveries meridian-transit 2 plays, eyepiece-vantage 2 plays, crew-lines 4 plays, slit pass frame 136, arrive true, muted engine opened 0 contexts, 0 fetches
+✔ three.js r186 and D16 place_core.js pinned by sha256 (3.295268ms)
+✔ high budget, empty sky and full sky (12 x 24 stars): counts printed and pinned (150.589851ms)
+✔ low fallback: counts printed, below high on every bar; the stars stay (they are the data) (55.329596ms)
+✔ runtime switch matches a fresh build both ways; high placeholders are freed (83.491482ms)
+✔ gate: oversize Phantom art on the plaque fails the place (22.212964ms)
+✔ start quality and renderer settings (16.568267ms)
+✔ the one shadow caster is the moon through the slit onto the pier: on at high (2048), off at low (51.907999ms)
+✔ signal follows the heartbeat only: the red night lamps light for an exact "ok" (26.486009ms)
+✔ dispose frees owned GPU objects (dome, drum, shutters and lines included), never caller art (39.056532ms)
+✔ fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced motion and skip land on the end pose with the slit open (35.533039ms)
+✔ fly-in: over the roof -> through the slit -> by the pier, exactly 5 s at 60 fps, 15 cm clear of every triangle, sliding shutters and 288 stars included (578.513208ms)
+✔ fly-in: the walk only passes when the shutters really part (shutters held shut are caught) (306.021737ms)
+✔ sky: NO DATA and zero stars without events; a full roster lights 12 x 24, one draw each (21.249686ms)
+✔ sky: a star needs an id, a logged-event kind, a real ts and a record ref; anything else is refused and counted (0.825293ms)
+✔ sky: newest 24 kept per bot (overflow counted), placed oldest first; 13th bot, bad and repeated bots refused (1.560287ms)
+✔ sky: star slots stay on the sky sphere, inside the dome, no two stars within the pick tolerance of each other (8.111576ms)
+✔ click a star -> its flat record; direct-open route lists every lit star newest first; misses return null (148.692807ms)
+✔ discoveries: three new Observatory rows obey D17 rules (reward kinds, never money or access, +0 draws) and collide with no D17 row (3.562471ms)
+✔ midnight gate: night, 0 <= hour < 1, camera inside the dome; anything else is closed (0.654059ms)
+✔ meridian-transit: fires once on entering the gate, re-arms when it closes; tube to the zenith, stars brighten; +0 draws, +0 textures (25.976995ms)
+✔ eyepiece-vantage: a click on the eyepiece (or open("eyepiece")) gives a pose looking down the tube; +0 draws (24.690798ms)
+✔ crew-lines: opening records from three different bots shows the lines once; two bots, or one bot three times, do not (21.143855ms)
+✔ D3 frame_budget wiring: slow p95 flips the Observatory (Tower row) to its low fallback (73.230332ms)
+✔ sound hooks (stub): shutter cue once as the halves start, every discovery once; none on reduced motion or an early skip (72.180918ms)
+✔ extendSoundTable: adds the Observatory rows to a copy, uses bank cues only, refuses to override (4.005598ms)
+✔ sound hooks against D18: real world_sound engine (muted) on the extended table routes the shutter, the pass and all three discoveries (33.734234ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2278.15733
+node --test test_observatory.mjs  2.34s user 0.56s system 2.37 total (wall)
+exit 0

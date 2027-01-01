@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World — Oceania — Pinnacle 44</title>
+<meta name="description" content="Oceania, the living city of the Colony. Simulation, denominated in Solari.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-world">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ══════════ PERMANENT CHROME — the portfolio header strip ══════════ -->
+<header class="strip" role="banner">
+  <a class="brand" href="index.html" aria-label="Pinnacle 44 — front door">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">PINNACLE&nbsp;44</span>
+  </a>
+  <dl class="strip-figures" aria-label="Portfolio summary">
+    <div class="fig"><dt>Total value</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Day P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>Total P&amp;L</dt><dd class="nodata">NO DATA</dd></div>
+    <div class="fig"><dt>As of</dt><dd class="nodata">NO DATA</dd></div>
+  </dl>
+  <div class="strip-end">
+    <span class="market-state"><span class="dot dot-closed" aria-hidden="true"></span>Feed not connected</span>
+  </div>
+</header>
+
+<!-- ══════════ TRANSIT RAIL — four doors + James ══════════ -->
+<nav class="rail" aria-label="Doors">
+  <ol class="line">
+    <li class="station is-here"><a href="world.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">World</span><span class="st-sub">Oceania · SIM</span></a></li>
+    <li class="station "><a href="portfolio.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Portfolio</span><span class="st-sub">The trust surface</span></a></li>
+    <li class="station "><a href="desk.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Desk</span><span class="st-sub">Markets &amp; trades</span></a></li>
+    <li class="station "><a href="vault.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">Vault</span><span class="st-sub">Records · Locked</span></a></li>
+    <li class="station station-james "><a href="james.html"><span class="st-dot" aria-hidden="true"></span><span class="st-name">James</span><span class="st-sub">In training</span></a></li>
+  </ol>
+</nav>
+
+<main id="main">
+<!-- ══════════ WORLD — Oceania ══════════ -->
+<section class="world-hero" aria-label="Oceania — the living city">
+  <div class="hero-sky" aria-hidden="true"></div>
+  <div class="hero-city" aria-hidden="true">
+    <img class="layer-back" src="assets/img/city-back.webp" alt="" width="2600" height="1500">
+    <img class="layer-front" src="assets/img/city-front.webp" alt="" width="2600" height="1500">
+  </div>
+  <div class="hero-fog" aria-hidden="true"></div>
+  <canvas class="rain" data-rain aria-hidden="true"></canvas>
+  <div class="wrap world-hero-inner">
+    <p class="eyebrow"><span class="no">01</span> The World · Colony · Simulation</p>
+    <h1 class="mega">Oceania</h1>
+    <p class="lede">The living city of the Colony — <strong>49 boroughs</strong> on the far side of the firm's door, where citizens work, trade, borrow, and are remembered. Every figure on this surface is simulation, denominated in <strong>Solari</strong>, and drawn from the Colony's own published record. <span class="badge badge-sim" style="vertical-align:2px">SIM · Solari</span></p>
+    <div class="world-stats" id="worldStats">
+      <div class="tile"><dt>Population alive</dt><dd class="nodata">LOADING</dd></div>
+      <div class="tile"><dt>Solari in wallets</dt><dd class="nodata">LOADING</dd></div>
+      <div class="tile"><dt>Trades this season</dt><dd class="nodata">LOADING</dd></div>
+      <div class="tile"><dt>Ledger rows</dt><dd class="nodata">LOADING</dd></div>
+      <div class="tile"><dt>Season day</dt><dd class="nodata">LOADING</dd></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <!-- districts -->
+  <section class="section" aria-label="The boroughs">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2 class="sec-title">The 49 boroughs</h2>
+      <p class="sec-note">The city as districts. Bar = share of the living population. Choose a borough to walk its streets; choose a citizen to open their dossier.</p>
+    </div>
+    <div class="districts" id="districts" role="group" aria-label="Boroughs"></div>
+  </section>
+
+  <!-- citizens + dossier -->
+  <section class="section" aria-label="Citizens">
+    <div class="sec-head">
+      <span class="sec-no">03</span>
+      <h2 class="sec-title" id="citTitle">Citizens</h2>
+      <p class="sec-note">The dead are grey and stay on the record. Nobody is removed.</p>
+    </div>
+    <div class="split">
+      <div class="cit-list" id="citList" role="group" aria-label="Citizens of the selected borough"></div>
+      <aside class="panel dossier" id="dossier" aria-label="Citizen dossier">
+        <div class="doss-head">
+          <p class="q" style="font-size:11px;letter-spacing:.2em;color:var(--faint);text-transform:uppercase;margin-bottom:8px">Citizen dossier</p>
+          <p class="doss-id" id="dossId">Select a citizen</p>
+          <p style="color:var(--muted);font-size:13.5px;margin-top:8px;line-height:1.6">Every citizen carries a job, a wallet, a debt, and a dominant feeling — and a ledger of their days. Choose one from the streets to read theirs.</p>
+        </div>
+        <div id="dossBody"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- bourse -->
+  <section class="section" aria-label="The Bourse">
+    <div class="sec-head">
+      <span class="sec-no">04</span>
+      <h2 class="sec-title">The Bourse</h2>
+      <p class="sec-note">The Colony's exchange floor. Prices in Solari, from the season ledger — paper only, always. <span class="badge badge-sim">SIM</span></p>
+    </div>
+    <div class="bourse-row" id="bourseRow"></div>
+  </section>
+
+  <!-- economy + feed -->
+  <section class="section" aria-label="Economy and city feed">
+    <div class="sec-head">
+      <span class="sec-no">05</span>
+      <h2 class="sec-title">The economy &amp; the wire</h2>
+      <p class="sec-note">One season, ninety days, on the record. Feelings move markets here: the Colony's citizens act on twenty emotions, and the overrides are counted, not hidden.</p>
+    </div>
+    <div class="split">
+      <div>
+        <div class="tiles" id="econTiles" style="grid-template-columns:1fr 1fr">
+          <div class="tile"><dt>Output</dt><dd class="nodata">LOADING</dd></div>
+          <div class="tile"><dt>Total staked · sportsbook</dt><dd class="nodata">LOADING</dd></div>
+          <div class="tile"><dt>Debt outstanding</dt><dd class="nodata">LOADING</dd></div>
+          <div class="tile"><dt>Emotion overrides</dt><dd class="nodata">LOADING</dd></div>
+          <div class="tile"><dt>Deaths this season</dt><dd class="nodata">LOADING</dd></div>
+          <div class="tile"><dt>Bankruptcies</dt><dd class="nodata">LOADING</dd></div>
+        </div>
+        <div class="panel" style="margin-top:18px">
+          <div class="panel-head"><span class="panel-title">Sportsbook</span><span class="badge badge-sim">SIM</span><span class="spacer"></span><span class="panel-sub" id="sbMeta">—</span></div>
+          <div style="overflow-x:auto">
+          <table class="data" aria-label="Recent sportsbook positions">
+            <thead><tr><th scope="col">Citizen</th><th scope="col">Day</th><th scope="col">Event</th><th scope="col">Side</th><th scope="col">Stake · Solari</th></tr></thead>
+            <tbody id="sbBody"><tr><td colspan="5" style="text-align:left"><span class="nodata">LOADING</span></td></tr></tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><span class="panel-title">City wire</span><span class="badge badge-sim">SIM</span></div>
+        <div class="panel-pad" style="padding-top:10px;padding-bottom:16px">
+          <ul class="feed-list" id="cityFeed"><li><span class="ft" style="color:var(--faint)">Reading the wire…</span></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- meridian -->
+  <section class="section" aria-label="Meridian">
+    <div class="sec-head">
+      <span class="sec-no">06</span>
+      <h2 class="sec-title">Meridian — the second city</h2>
+      <p class="sec-note">On the far side of Olympus Mons, a second city is chartered. Its geography stands in the World's map from the start; its record does not exist yet, and this surface will not pretend otherwise.</p>
+    </div>
+    <div class="panel panel-pad" style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+      <p style="font-family:var(--font-display);font-weight:600;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)">Meridian</p>
+      <p style="color:var(--muted);font-size:14.5px;line-height:1.65;flex:1;min-width:280px">Chartered, not yet published. When Meridian's first season record exists, it will stand here beside Oceania's — under its own name, its own currency, and the same SIM mark.</p>
+      <span class="nodata" style="font-size:14px">NO DATA</span>
+    </div>
+  </section>
+
+  <p style="margin-top:56px;color:var(--faint);font-size:12.5px;font-family:var(--font-data)" id="worldProvenance">Provenance: reading the Colony payload…</p>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <p class="foot-name">PINNACLE 44</p>
+      <p class="foot-line">A firm that contains a world.</p>
+    </div>
+    <nav class="foot-col" aria-label="Doors">
+      <h3>Doors</h3>
+      <a href="world.html">World — Oceania</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="desk.html">Desk</a>
+      <a href="vault.html">Vault</a>
+      <a href="james.html">James</a>
+    </nav>
+    <div class="foot-col">
+      <h3>Provenance</h3>
+      <p>Real-money figures appear only when a live feed is connected. Colony figures are simulation, denominated in Solari, and always carry the SIM mark. An empty surface says so — nothing on this site is estimated, cached, or invented.</p>
+    </div>
+    <div class="foot-col">
+      <h3>The firm</h3>
+      <p>Pinnacle 44 is a private firm. This site is its working premises: the World, the portfolio, the desk, and the records room, under one roof and one art direction.</p>
+    </div>
+  </div>
+  <p class="foot-legal">Pinnacle 44 is a private firm. This site is its working premises, published for the firm and its principals. Nothing here is an offer, a solicitation, or investment advice. Real-money figures appear only from the firm’s own connected feeds, each with its source and as-of time; simulation figures are denominated in Solari and always carry the SIM mark. Past performance does not guarantee future results. Hypothetical and scenario figures, where shown, are labelled as such and ship with their method.</p>
+    <div class="foot-base">
+    <span>© 2026 Pinnacle 44</span>
+    <span class="foot-sep" aria-hidden="true">·</span>
+    <span>guardian.pinnacle-44.com</span>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/rain.js"></script><script src="assets/js/world.js"></script>
+</body>
+</html>

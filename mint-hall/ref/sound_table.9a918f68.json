@@ -1,0 +1,768 @@
+{
+ "table": "guardian_world_sound_table",
+ "version": "D18",
+ "source": {
+  "site_tabs_sha256_prefix": "551d359b",
+  "discoveries_sha256_prefix": "55f4d5fa",
+  "discoveries_ts": "1792763093.868939",
+  "author": "Vision (D18)"
+ },
+ "defaults": {
+  "muted": true,
+  "storage_key": "guardian.world_sound.on",
+  "unlock_events": [
+   "pointerdown",
+   "keydown"
+  ],
+  "master_gain": 1.0,
+  "buses": {
+   "ui": 0.6,
+   "fly": 0.8,
+   "doors": 0.9,
+   "discoveries": 0.8
+  },
+  "voices_max": 16,
+  "load_parallel": 4,
+  "ramp_s": 0.02,
+  "panner": {
+   "panningModel": "HRTF",
+   "distanceModel": "inverse",
+   "refDistance": 1.5,
+   "maxDistance": 60.0,
+   "rolloffFactor": 1.0
+  }
+ },
+ "ui": {
+  "on": "ui_sound_on",
+  "off": "ui_sound_off",
+  "labels": {
+   "on": "Sound: on",
+   "off": "Sound: off"
+  }
+ },
+ "fly": {
+  "loop": "fly_whoosh_loop",
+  "door_pass": "fly_door_pass",
+  "arrive": "fly_arrive",
+  "door_radius_m": 1.5,
+  "fade_out_s": 0.15,
+  "filter_hz": {
+   "min": 300,
+   "max": 4300
+  }
+ },
+ "door_families": {
+  "glass": {
+   "open": "door_glass_open",
+   "close": "door_glass_close"
+  },
+  "wood": {
+   "open": "door_wood_open",
+   "close": "door_wood_close"
+  },
+  "steel": {
+   "open": "door_steel_open",
+   "close": "door_steel_close"
+  },
+  "blast": {
+   "open": "door_blast_open",
+   "close": "door_blast_close"
+  },
+  "sealed": {
+   "knock": "door_sealed_knock"
+  },
+  "none": {}
+ },
+ "doors": [
+  {
+   "row": 1,
+   "slug": "loading",
+   "title": "Loading",
+   "family": "none"
+  },
+  {
+   "row": 2,
+   "slug": "today",
+   "title": "Today",
+   "family": "wood"
+  },
+  {
+   "row": 3,
+   "slug": "portfolio",
+   "title": "Portfolio",
+   "family": "glass"
+  },
+  {
+   "row": 4,
+   "slug": "history",
+   "title": "History",
+   "family": "wood"
+  },
+  {
+   "row": 5,
+   "slug": "control-room",
+   "title": "Control Room",
+   "family": "steel"
+  },
+  {
+   "row": 6,
+   "slug": "tower",
+   "title": "Tower",
+   "family": "glass"
+  },
+  {
+   "row": 7,
+   "slug": "center",
+   "title": "Center",
+   "family": "glass"
+  },
+  {
+   "row": 8,
+   "slug": "pit",
+   "title": "Pit (Blue Star Exchange)",
+   "family": "steel"
+  },
+  {
+   "row": 9,
+   "slug": "city",
+   "title": "City (Default / home)",
+   "family": "none"
+  },
+  {
+   "row": 10,
+   "slug": "alfred",
+   "title": "Alfred",
+   "family": "wood"
+  },
+  {
+   "row": 11,
+   "slug": "lab",
+   "title": "Lab",
+   "family": "wood"
+  },
+  {
+   "row": 12,
+   "slug": "bunker",
+   "title": "Bunker",
+   "family": "blast"
+  },
+  {
+   "row": 13,
+   "slug": "farlight",
+   "title": "Farlight",
+   "family": "steel"
+  },
+  {
+   "row": 14,
+   "slug": "dulce",
+   "title": "Dulce",
+   "family": "sealed"
+  },
+  {
+   "row": 15,
+   "slug": "game-room",
+   "title": "Game Room",
+   "family": "wood"
+  },
+  {
+   "row": 16,
+   "slug": "big-brother",
+   "title": "Big Brother",
+   "family": "steel"
+  },
+  {
+   "row": 17,
+   "slug": "psych-desk",
+   "title": "Parasite Psych Desk",
+   "family": "wood"
+  },
+  {
+   "row": 18,
+   "slug": "harbor",
+   "title": "Harbor",
+   "family": "none"
+  },
+  {
+   "row": 19,
+   "slug": "builders",
+   "title": "Builders",
+   "family": "none"
+  },
+  {
+   "row": 20,
+   "slug": "silicon-valley",
+   "title": "Silicon Valley",
+   "family": "glass"
+  },
+  {
+   "row": 21,
+   "slug": "forge",
+   "title": "Forge",
+   "family": "steel"
+  },
+  {
+   "row": 22,
+   "slug": "mint",
+   "title": "The Mint",
+   "family": "steel"
+  },
+  {
+   "row": 23,
+   "slug": "gatehouse",
+   "title": "Gatehouse",
+   "family": "steel"
+  },
+  {
+   "row": 24,
+   "slug": "bourse",
+   "title": "Bourse",
+   "family": "glass"
+  },
+  {
+   "row": 25,
+   "slug": "courthouse",
+   "title": "Courthouse",
+   "family": "wood"
+  },
+  {
+   "row": 26,
+   "slug": "picks",
+   "title": "Picks",
+   "family": "wood"
+  },
+  {
+   "row": 27,
+   "slug": "stadium",
+   "title": "Stadium",
+   "family": "steel"
+  },
+  {
+   "row": 28,
+   "slug": "world",
+   "title": "World",
+   "family": "none"
+  }
+ ],
+ "discoveries": [
+  {
+   "n": 1,
+   "id": "first-light-meridian",
+   "place": "gatehouse",
+   "reward_kind": "cosmetic",
+   "hear": "one low bell from the shared SFX bank.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "bell_low",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.6,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "whisper-gallery",
+   "place": "courthouse",
+   "reward_kind": "cosmetic",
+   "hear": "your voice returns once, two seconds late, from the dome.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "echo_murmur",
+     "at_s": 2.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 2.6,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "lantern-tide",
+   "place": "harbor",
+   "reward_kind": "cosmetic",
+   "hear": "the harbor bell answers in three low tones.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "bell_low",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "bell_low",
+     "at_s": 1.1,
+     "gain": 0.9,
+     "rate": 1.0
+    },
+    {
+     "cue": "bell_low",
+     "at_s": 2.2,
+     "gain": 0.8,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 3.6,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "the-third-card",
+   "place": "psych-desk",
+   "reward_kind": "lore",
+   "hear": "a soft paper slide.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "paper_slide",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_lore",
+     "at_s": 0.4,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "hammer-echo",
+   "place": "forge",
+   "reward_kind": "cosmetic",
+   "hear": "the Forge answers with a perfect-fourth ring.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "forge_ring",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.2,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "coinfall-chime",
+   "place": "mint",
+   "reward_kind": "cosmetic",
+   "hear": "a chime sounds the pitch of the hour, one note per hour past dawn.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "chime_hour",
+     "at_s": 0.0,
+     "gain": 0.9,
+     "rate": 1.0,
+     "repeat": {
+      "count_from": "hours_past_dawn",
+      "max": 12,
+      "every_s": 0.35
+     },
+     "rate_from": {
+      "semitones_from": "hours_past_dawn",
+      "max": 12
+     }
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.0,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "the-quiet-bell",
+   "place": "bourse",
+   "reward_kind": "cosmetic",
+   "hear": "a single bell tone, then silence.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.0,
+     "gain": 0.5,
+     "rate": 1.0
+    },
+    {
+     "cue": "bell_low",
+     "at_s": 0.3,
+     "gain": 1.0,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "the-unplayed-game",
+   "place": "game-room",
+   "reward_kind": "cosmetic",
+   "hear": "a cloth whisper and one soft thud.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "cloth_thud",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.7,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "the-chalk-remembers",
+   "place": "picks",
+   "reward_kind": "cosmetic",
+   "hear": "chalk hiss.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "chalk_hiss",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.7,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "floodlight-bloom",
+   "place": "stadium",
+   "reward_kind": "cosmetic",
+   "hear": "a rising crowd bed, no voices.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "crowd_bed",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.2,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "id": "down-the-steps",
+   "place": "pit",
+   "reward_kind": "cosmetic",
+   "hear": "the pulse lands in time with your footfalls.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "footfall_pulse",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0,
+     "repeat": {
+      "count": 4,
+      "every_s": 0.5
+     }
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 2.1,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "id": "the-long-shadow",
+   "place": "center",
+   "reward_kind": "vantage",
+   "hear": "the wind shifts register.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "wind_shift",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_vantage",
+     "at_s": 0.8,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "id": "pigeon-parliament",
+   "place": "city",
+   "reward_kind": "cosmetic",
+   "hear": "a soft cooing swell.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "coo_swell",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.3,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "id": "scaffold-song",
+   "place": "builders",
+   "reward_kind": "cosmetic",
+   "hear": "they ring a pentatonic phrase that changes with the hour.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "chime_hour",
+     "at_s": 0.0,
+     "gain": 0.8,
+     "rate": 1.0,
+     "phrase": {
+      "semitones": [
+       0,
+       2,
+       4,
+       7,
+       9
+      ],
+      "rotate_from": "hour",
+      "every_s": 0.22
+     }
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.6,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "id": "the-server-aurora",
+   "place": "silicon-valley",
+   "reward_kind": "cosmetic",
+   "hear": "low fan harmonics, almost subsonic.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "fan_hum",
+     "at_s": 0.0,
+     "gain": 0.9,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.5,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "id": "the-door-listens",
+   "place": "dulce",
+   "reward_kind": "cosmetic",
+   "hear": "a deep resonant answer from inside; the door never opens.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "door_sealed_knock",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.9,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "id": "the-ferrymans-nod",
+   "place": "harbor",
+   "reward_kind": "lore",
+   "hear": "rope creak and water slap.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "rope_water",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_lore",
+     "at_s": 1.2,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "id": "the-empty-bench",
+   "place": "courthouse",
+   "reward_kind": "cosmetic",
+   "hear": "one distant gavel tap.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "gavel_tap",
+     "at_s": 0.0,
+     "gain": 0.5,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.6,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "id": "opening-cry",
+   "place": "bourse",
+   "reward_kind": "cosmetic",
+   "hear": "the opening cry, three syllables.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "opening_cry",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.0,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "id": "the-house-lights-low",
+   "place": "game-room",
+   "reward_kind": "cosmetic",
+   "hear": "the room tone drops half an octave.",
+   "spatial": "listener",
+   "steps": [
+    {
+     "cue": "room_drop",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 1.0,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "id": "the-board-resets",
+   "place": "picks",
+   "reward_kind": "lore",
+   "hear": "a ripple of slate clicks.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "slate_clicks",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_lore",
+     "at_s": 0.9,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "id": "the-seventh-lap",
+   "place": "stadium",
+   "reward_kind": "cosmetic",
+   "hear": "one soft tone as the time lands.",
+   "spatial": "at",
+   "steps": [
+    {
+     "cue": "soft_tone",
+     "at_s": 0.0,
+     "gain": 1.0,
+     "rate": 1.0
+    },
+    {
+     "cue": "disc_cosmetic",
+     "at_s": 0.8,
+     "gain": 0.5,
+     "rate": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+v24.22.1
+three.js r186 (npm three@0.186.1, tarball sha512 integrity verified against registry)
+COUNTS high: draws 17 (main 14 + shadow 3) /150, textures 4, texture bytes 50331644 = 48.000 MB /256, PASS
+COUNTS low: draws 13 (main 13 + shadow 0) /150, textures 3, texture bytes 2097148 = 2.000 MB /256, PASS
+FLYIN frames 240, max step 2.630 m, max step within 2 m of glass 0.180 m, window crossing 0.00,2.03,9.99
+D3 WIRE tower: p95 20 ms > 16.8 -> low; draws 17 -> 13, peak 48.000 MB
+✔ three.js r186 pinned (2.023337ms)
+✔ high budget: counts printed and pinned (76.093684ms)
+✔ low fallback: counts printed, below high on every bar (62.252841ms)
+✔ runtime switch matches a fresh build both ways (83.032368ms)
+✔ gate: 149 draws pass, 150 fail; 256 MB fails, just under passes (5.357631ms)
+✔ gate: oversize Phantom art fails the Tower, hidden objects and empty instances are not counted (14.042475ms)
+✔ multi-material groups cost one draw each; every texture slot is counted once (1.161093ms)
+✔ shadow pass counted only when shadows are on (1.132139ms)
+✔ textureBytes: RGBA8, full mip chain (0.478468ms)
+✔ fly-in: outside -> through the mullion gap -> seat, exactly 4 s at 60 fps (56.194258ms)
+✔ fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced motion and skip land on the seat (23.822874ms)
+✔ start quality and renderer settings (0.740401ms)
+✔ windows follow the heartbeat only; missing or anything but "ok" is STALE (25.208023ms)
+✔ dispose frees owned GPU objects, never caller art (23.738227ms)
+✔ D3 frame_budget wiring: slow p95 flips the Tower to its low fallback (46.740038ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 437.512922
+exit 0

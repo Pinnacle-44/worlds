@@ -1,0 +1,60 @@
+$ python3 mut_d22.py
+KILLED   shutters never open            by fly-in: over the roof -> through the slit -> by the pier, ex; fly-in: the walk only passes when the shutters really part (
+KILLED   shutters slide into the slit   by fly-in: the walk only passes when the shutters really part (
+KILLED   shutters slide 12 deg          by fly-in: the walk only passes when the shutters really part (
+KILLED   shutters open late             by fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced mot; fly-in: over the roof -> through the slit -> by the pier, ex +1 more
+KILLED   skip leaves the slit shut      by fly-in: hitches clamp to 0.1 s, junk dt ignored, reduced mot
+KILLED   slit faces -z                  by fly-in: over the roof -> through the slit -> by the pier, ex; fly-in: the walk only passes when the shutters really part (
+KILLED   one shutter half on the wrong side by fly-in: the walk only passes when the shutters really part (
+KILLED   no slit waypoints              by fly-in: over the roof -> through the slit -> by the pier, ex
+KILLED   path off the slit centre       by fly-in: over the roof -> through the slit -> by the pier, ex
+KILLED   ends at the eyepiece           by click a star -> its flat record; direct-open route lists eve; fly-in: over the roof -> through the slit -> by the pier, ex
+KILLED   tube parked toward the slit    by eyepiece-vantage: a click on the eyepiece (or open("eyepiece; fly-in: over the roof -> through the slit -> by the pier, ex +1 more
+KILLED   eyepiece at the front          by fly-in: over the roof -> through the slit -> by the pier, ex
+KILLED   stars hidden at low            by D3 frame_budget wiring: slow p95 flips the Observatory (Towe; low fallback: counts printed, below high on every bar; the s +1 more
+KILLED   star dust stays at low         by D3 frame_budget wiring: slow p95 flips the Observatory (Towe; low fallback: counts printed, below high on every bar; the s +1 more
+KILLED   shadow map 1024                by high budget, empty sky and full sky (12 x 24 stars): counts ; runtime switch matches a fresh build both ways; high placeho +1 more
+KILLED   plaque not an atlas            by high budget, empty sky and full sky (12 x 24 stars): counts ; low fallback: counts printed, below high on every bar; the s +1 more
+KILLED   moon behind the dome           by the one shadow caster is the moon through the slit onto the 
+KILLED   night lamp casts the shadow    by D3 frame_budget wiring: slow p95 flips the Observatory (Towe; high budget, empty sky and full sky (12 x 24 stars): counts  +3 more
+KILLED   lamps ignore the heartbeat     by signal follows the heartbeat only: the red night lamps light
+KILLED   lamp glow always lit           by signal follows the heartbeat only: the red night lamps light
+KILLED   dispose leaks the dome         by dispose frees owned GPU objects (dome, drum, shutters and li
+KILLED   heartbeat lights a star        by sky: a star needs an id, a logged-event kind, a real ts and 
+KILLED   ts unchecked                   by sky: a star needs an id, a logged-event kind, a real ts and 
+KILLED   ref not required               by sky: a star needs an id, a logged-event kind, a real ts and 
+KILLED   duplicate ids light twice      by sky: a star needs an id, a logged-event kind, a real ts and 
+KILLED   oldest kept on overflow        by click a star -> its flat record; direct-open route lists eve; sky: newest 24 kept per bot (overflow counted), placed oldes
+KILLED   overflow uncounted             by sky: newest 24 kept per bot (overflow counted), placed oldes
+KILLED   30 stars per bot               by sky: newest 24 kept per bot (overflow counted), placed oldes
+KILLED   13th bot accepted              by sky: newest 24 kept per bot (overflow counted), placed oldes
+KILLED   repeated bot accepted          by sky: newest 24 kept per bot (overflow counted), placed oldes
+KILLED   empty sky reads LIT            by sky: NO DATA and zero stars without events; a full roster li
+KILLED   setSky keeps old stars         by sky: NO DATA and zero stars without events; a full roster li
+KILLED   pick tolerance 5 m             by click a star -> its flat record; direct-open route lists eve; eyepiece-vantage: a click on the eyepiece (or open("eyepiece
+KILLED   pick behind the camera         by click a star -> its flat record; direct-open route lists eve
+KILLED   eyepiece pick radius 30 m      by click a star -> its flat record; direct-open route lists eve
+KILLED   records unsorted               by click a star -> its flat record; direct-open route lists eve
+KILLED   crew-lines on two bots         by crew-lines: opening records from three different bots shows 
+KILLED   crew-lines never shown         by crew-lines: opening records from three different bots shows 
+KILLED   crew-lines mesh in the decor   by D3 frame_budget wiring: slow p95 flips the Observatory (Towe; low fallback: counts printed, below high on every bar; the s +1 more
+KILLED   crew-lines hidden until found  by D3 frame_budget wiring: slow p95 flips the Observatory (Towe; high budget, empty sky and full sky (12 x 24 stars): counts  +3 more
+KILLED   midnight hour runs to 2        by meridian-transit: fires once on entering the gate, re-arms w; midnight gate: night, 0 <= hour < 1, camera inside the dome;
+KILLED   any day part                   by midnight gate: night, 0 <= hour < 1, camera inside the dome;
+KILLED   presence not needed            by meridian-transit: fires once on entering the gate, re-arms w; midnight gate: night, 0 <= hour < 1, camera inside the dome; +1 more
+KILLED   drum height ignored            by midnight gate: night, 0 <= hour < 1, camera inside the dome;
+KILLED   tube does not swing            by meridian-transit: fires once on entering the gate, re-arms w
+KILLED   stars do not brighten          by meridian-transit: fires once on entering the gate, re-arms w
+KILLED   transit every frame            by meridian-transit: fires once on entering the gate, re-arms w; sound hooks (stub): shutter cue once as the halves start, ev +1 more
+KILLED   vantage looks backwards        by eyepiece-vantage: a click on the eyepiece (or open("eyepiece; meridian-transit: fires once on entering the gate, re-arms w
+KILLED   shutter cue every frame        by sound hooks (stub): shutter cue once as the halves start, ev
+KILLED   shutter cue on a skip          by sound hooks (stub): shutter cue once as the halves start, ev
+KILLED   no slit for the fly pass       by sound hooks (stub): shutter cue once as the halves start, ev; sound hooks against D18: real world_sound engine (muted) on 
+KILLED   events queued with no sound    by sound hooks (stub): shutter cue once as the halves start, ev
+KILLED   extend edits the D18 table     by extendSoundTable: adds the Observatory rows to a copy, uses 
+KILLED   extend overrides a door row    by extendSoundTable: adds the Observatory rows to a copy, uses 
+KILLED   shutter is glass               by extendSoundTable: adds the Observatory rows to a copy, uses ; sound hooks against D18: real world_sound engine (muted) on 
+KILLED   transit sound at the floor     by meridian-transit: fires once on entering the gate, re-arms w; sound hooks (stub): shutter cue once as the halves start, ev
+mutants 56, valid 56, killed 56, survived 0, 136.1 s wall
+python3 mut_d22.py  135.92s user 29.83s system 136.25 total (wall)
+exit 0
